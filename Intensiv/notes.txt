@@ -1,0 +1,16 @@
+Для добавления своей команды в джанго 
+
+1. В папке приложения создаем папку management
+2. В папке management создаем папку commands
+3. Создаем файл с названием команды 
+
+
+Чтоб закинуть проект на гит хаб
+1. Создаете на гит хабе пустой проект 
+2. git remote add origin ссылка на проект 
+3. git add .
+4. git commit -m ""
+5. git push origin main
+
+
+python3 manage.py run_assistant
